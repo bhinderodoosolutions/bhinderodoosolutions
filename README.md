@@ -27,4 +27,4 @@ delivered clean, tested and upgrade-safe.**
 | ↳ [`bhinder_invoice_report_by_delivery`](https://github.com/bhinderodoosolutions/odoo-addons/tree/20.0/bhinder_invoice_report_by_delivery) | **Demo:** customer invoice PDF grouped by delivery order, on top of OCA's invoice-to-picking link; totals unchanged. Tested on Odoo 20.0 Community |
 
 The demos are independently developed and inspired by public Odoo community discussions. They are not client
-projects and uses no client data.
+projects and use no client data.

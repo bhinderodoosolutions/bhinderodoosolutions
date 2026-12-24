@@ -3,6 +3,8 @@
 **Odoo developer for agencies and growing businesses: custom modules, reports and integrations on Odoo 17–20,
 delivered clean, tested and upgrade-safe.**
 
+**Website:** [bhinder-odoo-solutions.vercel.app](https://bhinder-odoo-solutions.vercel.app) · [Request a quote](https://bhinder-odoo-solutions.vercel.app/contact/)
+
 - **Clean:** I follow Odoo's developer guidelines and extend standard models and views by inheritance, without
   editing Odoo's own code.
 - **Tested:** every module ships with automated tests that run before delivery.
@@ -28,3 +30,5 @@ delivered clean, tested and upgrade-safe.**
 
 The demos are independently developed and inspired by public Odoo community discussions. They are not client
 projects and use no client data.
+
+Odoo is a trademark of Odoo S.A. Bhinder Odoo Solutions is not affiliated with or endorsed by Odoo S.A.

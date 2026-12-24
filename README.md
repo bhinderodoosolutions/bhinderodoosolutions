@@ -1,17 +1,19 @@
 ## Bhinder Odoo Solutions
 
-**Odoo developer for agencies and growing businesses: custom modules, reports and integrations on Odoo 17–20,
-delivered clean, tested and upgrade-safe.**
+**Software development and AI solutions for growing businesses and agencies: web and mobile apps, AI agents
+and automation, API integrations and Odoo ERP, custom-built, tested and scalable.**
 
 **Website:** [bhinder-odoo-solutions.vercel.app](https://bhinder-odoo-solutions.vercel.app) · [Request a quote](https://bhinder-odoo-solutions.vercel.app/contact/)
 
-- **Clean:** I follow Odoo's developer guidelines and extend standard models and views by inheritance, without
+Our Odoo work covers modules, reports and integrations on Odoo 17–20:
+
+- **Clean:** we follow Odoo's developer guidelines and extend standard models and views by inheritance, without
   editing Odoo's own code.
 - **Tested:** every module ships with automated tests that run before delivery.
 - **Upgrade-safe:** no core patches and no copied core code, so a module can be ported to the next version instead
   of rewritten.
 
-### What I do
+### Odoo services
 
 | Service | For |
 |---|---|
